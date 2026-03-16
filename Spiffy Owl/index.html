@@ -1,0 +1,857 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Logo Design Brief — Spiffy Owl Design Studio</title>
+  <meta name="description" content="Submit your logo design brief to Spiffy Owl Design Studio. Tell us about your brand, colors, and vision." />
+  <meta name="robots" content="noindex, nofollow" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='50' fill='%230d5a62'/><text y='.9em' font-size='60' x='18'>🦉</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@300;400;600;700&family=Playfair+Display:wght@700&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet" />
+
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --teal-dark:  #0a4f58;
+      --teal:       #0d5a62;
+      --teal-mid:   #0e6168;
+      --navy:       #1b3a52;
+      --gold:       #c8a456;
+      --gold-lt:    #d4b76a;
+      --gold-dk:    #b89040;
+      --offwhite:   #faf9f4;
+      --offwhite2:  #f4f2ec;
+      --line:       rgba(27, 58, 82, 0.18);
+      --label:      #1b3a52;
+      --hint:       #6b7c8a;
+      --error:      #a63232;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      min-height: 100vh;
+      font-family: 'Josefin Sans', sans-serif;
+      background:
+        radial-gradient(ellipse 70% 60% at 20% 30%, rgba(14,97,104,0.9) 0%, transparent 60%),
+        radial-gradient(ellipse 60% 50% at 80% 70%, rgba(10,79,88,0.8) 0%, transparent 60%),
+        linear-gradient(150deg, #0a4a52 0%, #0d5a62 45%, #0e6870 100%);
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      padding: 48px 20px 64px;
+    }
+
+    /* ── Card ── */
+    .card {
+      width: 100%;
+      max-width: 600px;
+      background: var(--offwhite);
+      border-radius: 18px;
+      box-shadow:
+        0 40px 100px rgba(0, 0, 0, 0.28),
+        0 8px 28px rgba(0, 0, 0, 0.12),
+        0 0 0 1px rgba(200, 164, 86, 0.12);
+      overflow: hidden;
+      animation: cardRise 0.9s cubic-bezier(0.22, 1, 0.36, 1) both;
+    }
+
+    @keyframes cardRise {
+      from { opacity: 0; transform: translateY(28px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+
+    /* ── Card Header ── */
+    .card-header {
+      padding: 48px 52px 36px;
+      text-align: center;
+      border-bottom: 1px solid rgba(200, 164, 86, 0.22);
+      background: var(--offwhite);
+    }
+
+    .brand-name {
+      font-family: 'Josefin Sans', sans-serif;
+      font-weight: 700;
+      font-size: clamp(1.7rem, 5vw, 2.2rem);
+      letter-spacing: 0.18em;
+      color: var(--navy);
+      line-height: 1;
+      margin-bottom: 6px;
+    }
+
+    .brand-name span { color: var(--gold); }
+
+    .studio-sub {
+      font-family: 'Josefin Sans', sans-serif;
+      font-weight: 300;
+      font-size: 0.7rem;
+      letter-spacing: 0.52em;
+      color: var(--navy);
+      text-transform: uppercase;
+      opacity: 0.7;
+      margin-bottom: 22px;
+    }
+
+    .header-rule {
+      width: 48px;
+      height: 1.5px;
+      background: linear-gradient(90deg, transparent, var(--gold), transparent);
+      margin: 0 auto 16px;
+      border: none;
+    }
+
+    .brief-title {
+      font-family: 'Josefin Sans', sans-serif;
+      font-weight: 600;
+      font-size: 0.7rem;
+      letter-spacing: 0.5em;
+      color: var(--gold);
+      text-transform: uppercase;
+    }
+
+    /* ── Form body ── */
+    .card-form {
+      padding: 40px 52px 0;
+    }
+
+    /* Required legend */
+    .required-legend {
+      font-size: 0.72rem;
+      letter-spacing: 0.04em;
+      color: var(--hint);
+      margin-bottom: 32px;
+    }
+
+    .required-legend .req { color: var(--gold-dk); font-weight: 700; }
+
+    /* ── Fields ── */
+    .field {
+      margin-bottom: 32px;
+      opacity: 0;
+      animation: fieldIn 0.6s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+
+    .field:nth-child(1)  { animation-delay: 0.25s; }
+    .field:nth-child(2)  { animation-delay: 0.33s; }
+    .field:nth-child(3)  { animation-delay: 0.41s; }
+    .field:nth-child(4)  { animation-delay: 0.48s; }
+    .field:nth-child(5)  { animation-delay: 0.55s; }
+    .field:nth-child(6)  { animation-delay: 0.62s; }
+    .field:nth-child(7)  { animation-delay: 0.69s; }
+    .field:nth-child(8)  { animation-delay: 0.76s; }
+    .field:nth-child(9)  { animation-delay: 0.83s; }
+
+    @keyframes fieldIn {
+      from { opacity: 0; transform: translateY(10px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Label — clean on white, no backdrop needed */
+    .field label {
+      display: block;
+      font-family: 'Playfair Display', serif;
+      font-weight: 700;
+      font-size: 1rem;
+      color: var(--label);
+      margin-bottom: 6px;
+      padding-left: 10px;
+      border-left: 2.5px solid var(--gold);
+      line-height: 1.3;
+    }
+
+    .field label .req {
+      color: var(--gold-dk);
+      margin-left: 2px;
+      font-family: 'Josefin Sans', sans-serif;
+      font-weight: 600;
+      font-size: 0.9em;
+    }
+
+    .field label .hint {
+      display: block;
+      font-family: 'Josefin Sans', sans-serif;
+      font-weight: 400;
+      font-size: 0.73rem;
+      letter-spacing: 0.03em;
+      color: var(--hint);
+      margin-top: 3px;
+    }
+
+    /* Input wrapper */
+    .line-wrap { position: relative; }
+
+    .line-wrap::after {
+      content: '';
+      position: absolute;
+      bottom: 0; left: 0;
+      width: 0;
+      height: 1.5px;
+      background: var(--gold);
+      transition: width 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+      pointer-events: none;
+    }
+
+    .line-wrap:focus-within::after { width: 100%; }
+
+    .field input[type="text"],
+    .field input[type="email"],
+    .field textarea {
+      width: 100%;
+      background: transparent;
+      border: none;
+      border-bottom: 1.5px solid var(--line);
+      outline: none;
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.08rem;
+      color: var(--navy);
+      padding: 7px 0 9px;
+      resize: none;
+      transition: border-color 0.25s;
+    }
+
+    .field input[type="text"]:focus-visible,
+    .field input[type="email"]:focus-visible,
+    .field textarea:focus-visible {
+      outline: 2px solid var(--gold);
+      outline-offset: 3px;
+      border-radius: 2px;
+    }
+
+    .field input::placeholder,
+    .field textarea::placeholder {
+      color: rgba(27, 58, 82, 0.28);
+      font-style: italic;
+    }
+
+    .field textarea { min-height: 28px; line-height: 1.65; }
+
+    /* Validation error */
+    .field-error {
+      display: none;
+      font-size: 0.72rem;
+      letter-spacing: 0.03em;
+      color: var(--error);
+      margin-top: 5px;
+      padding-left: 10px;
+    }
+
+    .field.invalid .field-error  { display: block; }
+    .field.invalid input,
+    .field.invalid textarea       { border-bottom-color: var(--error); }
+
+    /* ── Color swatches ── */
+    .swatch-label {
+      font-size: 0.7rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--hint);
+      margin-top: 12px;
+      margin-bottom: 8px;
+    }
+
+    .color-swatches {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      padding-bottom: 4px;
+    }
+
+    .swatch {
+      width: 26px;
+      height: 26px;
+      border-radius: 50%;
+      cursor: pointer;
+      border: 2.5px solid transparent;
+      padding: 0;
+      transition: transform 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
+    }
+
+    .swatch:hover,
+    .swatch:focus-visible    { transform: scale(1.18); box-shadow: 0 2px 8px rgba(0,0,0,0.18); }
+    .swatch:focus-visible    { outline: 2px solid var(--gold); outline-offset: 2px; }
+    .swatch[aria-pressed="true"] { border-color: var(--navy); transform: scale(1.18); }
+
+    /* ── Section divider ── */
+    .section-divider {
+      height: 1px;
+      background: linear-gradient(90deg, transparent, rgba(200,164,86,0.3), transparent);
+      margin: 36px 0 32px;
+    }
+
+    /* ── Inspiration section ── */
+    .inspo-heading {
+      font-family: 'Playfair Display', serif;
+      font-weight: 700;
+      font-size: 1rem;
+      color: var(--label);
+      padding-left: 10px;
+      border-left: 2.5px solid var(--gold);
+      margin-bottom: 14px;
+      line-height: 1.4;
+    }
+
+    /* Upload area */
+    .upload-btn {
+      display: block;
+      width: 100%;
+      background: var(--offwhite2);
+      border: 1.5px dashed rgba(27,58,82,0.22);
+      border-radius: 10px;
+      padding: 18px 20px;
+      text-align: center;
+      cursor: pointer;
+      font-family: inherit;
+      transition: border-color 0.25s, background 0.25s;
+    }
+
+    .upload-btn:hover,
+    .upload-btn:focus-visible {
+      border-color: var(--gold);
+      background: rgba(200, 164, 86, 0.06);
+    }
+
+    .upload-btn:focus-visible {
+      outline: 2px solid var(--gold);
+      outline-offset: 3px;
+    }
+
+    .upload-btn input[type="file"] { display: none; }
+
+    .upload-icon { display: block; margin: 0 auto 8px; color: var(--gold); }
+
+    .upload-text {
+      font-family: 'Josefin Sans', sans-serif;
+      font-size: 0.76rem;
+      letter-spacing: 0.06em;
+      color: var(--hint);
+      display: block;
+    }
+
+    .upload-ext {
+      font-size: 0.68rem;
+      color: rgba(107, 124, 138, 0.7);
+      display: block;
+      margin-top: 3px;
+    }
+
+    .file-names {
+      font-family: 'Cormorant Garamond', serif;
+      font-style: italic;
+      font-size: 0.88rem;
+      color: var(--navy);
+      margin-top: 6px;
+      min-height: 1.2em;
+    }
+
+    .inspo-notes-label {
+      display: block;
+      font-family: 'Josefin Sans', sans-serif;
+      font-size: 0.72rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--hint);
+      margin-top: 20px;
+      margin-bottom: 5px;
+    }
+
+    .inspo-notes-input {
+      width: 100%;
+      background: transparent;
+      border: none;
+      border-bottom: 1.5px solid var(--line);
+      outline: none;
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.08rem;
+      color: var(--navy);
+      padding: 7px 0 9px;
+      resize: none;
+      transition: border-bottom-color 0.25s;
+    }
+
+    .inspo-notes-input:focus-visible {
+      outline: 2px solid var(--gold);
+      outline-offset: 3px;
+      border-radius: 2px;
+    }
+
+    .inspo-notes-input::placeholder {
+      color: rgba(27,58,82,0.28);
+      font-style: italic;
+    }
+
+    /* ── Submit ── */
+    .submit-area {
+      padding: 36px 52px 40px;
+    }
+
+    .btn-submit {
+      display: block;
+      width: 100%;
+      font-family: 'Josefin Sans', sans-serif;
+      font-weight: 700;
+      font-size: 0.76rem;
+      letter-spacing: 0.38em;
+      text-transform: uppercase;
+      color: var(--navy);
+      background: linear-gradient(135deg, var(--gold) 0%, var(--gold-lt) 100%);
+      border: none;
+      padding: 16px 24px;
+      border-radius: 6px;
+      cursor: pointer;
+      position: relative;
+      overflow: hidden;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+      box-shadow: 0 4px 16px rgba(200, 164, 86, 0.35);
+    }
+
+    .btn-submit::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: rgba(255,255,255,0);
+      transition: background 0.3s;
+    }
+
+    .btn-submit:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 24px rgba(200, 164, 86, 0.45);
+    }
+
+    .btn-submit:hover::after { background: rgba(255,255,255,0.1); }
+
+    .btn-submit:focus-visible {
+      outline: 2.5px solid var(--navy);
+      outline-offset: 4px;
+    }
+
+    .btn-submit span { position: relative; z-index: 1; }
+
+    /* ── Card Footer ── */
+    .card-footer {
+      background: var(--navy);
+      padding: 18px 52px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .footer-brand {
+      font-family: 'Josefin Sans', sans-serif;
+      font-size: 0.65rem;
+      letter-spacing: 0.3em;
+      text-transform: uppercase;
+      color: rgba(255,255,255,0.45);
+    }
+
+    .footer-contacts {
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .footer-item {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      font-family: 'Josefin Sans', sans-serif;
+      font-size: 0.7rem;
+      color: rgba(255,255,255,0.75);
+      letter-spacing: 0.02em;
+    }
+
+    .footer-item svg { color: var(--gold-lt); flex-shrink: 0; }
+
+    /* ── Toast ── */
+    .toast {
+      display: none;
+      position: fixed;
+      top: 24px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: var(--navy);
+      color: white;
+      font-family: 'Josefin Sans', sans-serif;
+      font-size: 0.78rem;
+      letter-spacing: 0.1em;
+      padding: 12px 28px;
+      border-left: 3px solid var(--gold);
+      border-radius: 4px;
+      z-index: 9999;
+      box-shadow: 0 8px 32px rgba(0,0,0,0.25);
+    }
+
+    /* ── Responsive ── */
+    @media (max-width: 560px) {
+      body                { padding: 24px 12px 48px; }
+      .card-header        { padding: 36px 28px 28px; }
+      .card-form          { padding: 32px 28px 0; }
+      .submit-area        { padding: 28px 28px 32px; }
+      .card-footer        { padding: 16px 28px; flex-direction: column; align-items: flex-start; gap: 10px; }
+      .footer-contacts    { gap: 12px; }
+    }
+
+    /* ── Reduced motion ── */
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-delay:    0ms    !important;
+        transition-duration: 0.01ms !important;
+      }
+      .card, .field { opacity: 1 !important; }
+      .line-wrap::after { display: none; }
+    }
+  </style>
+</head>
+
+<body>
+
+<!-- ══ CARD ══ -->
+<div class="card" role="main">
+
+  <!-- Header -->
+  <header class="card-header">
+
+    <h1 class="brand-name">SPIFFY <span>OWL</span></h1>
+    <p class="studio-sub">Design Studio</p>
+    <hr class="header-rule" aria-hidden="true" />
+    <p class="brief-title">Logo Design Brief</p>
+  </header>
+
+  <!-- Form -->
+  <form
+    class="card-form"
+    action="https://formsubmit.co/deguianathan@gmail.com"
+    method="POST"
+    enctype="multipart/form-data"
+    aria-label="Logo Design Brief submission form"
+    novalidate
+    id="briefForm"
+  >
+    <input type="hidden" name="_subject"  value="New Logo Design Brief — Spiffy Owl Design Studio" />
+    <input type="hidden" name="_template" value="box" />
+    <input type="hidden" name="_next"     value="" id="next-url" />
+    <!-- Honeypot: bots fill this, humans don't — FormSubmit silently discards the submission -->
+    <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off" />
+
+    <p class="required-legend" aria-hidden="true">
+      Fields marked <span class="req">*</span> are required.
+    </p>
+
+    <!-- 1. Company Name -->
+    <div class="field" id="field-company">
+      <label for="company">
+        Name of the company or brand<span class="req" aria-label="required"> *</span>
+      </label>
+      <div class="line-wrap">
+        <input type="text" id="company" name="Company or Brand Name"
+               placeholder="Your brand name…"
+               required aria-required="true" aria-describedby="err-company" />
+      </div>
+      <span class="field-error" id="err-company" role="alert">Please enter your company or brand name.</span>
+    </div>
+
+    <!-- 2. Nature of Business -->
+    <div class="field" id="field-business">
+      <label for="business">
+        Nature of business<span class="req" aria-label="required"> *</span>
+        <span class="hint">What does your business do?</span>
+      </label>
+      <div class="line-wrap">
+        <textarea id="business" name="Nature of Business" rows="2"
+                  placeholder="e.g. Boutique skincare brand, real estate agency…"
+                  required aria-required="true" aria-describedby="err-business"></textarea>
+      </div>
+      <span class="field-error" id="err-business" role="alert">Please describe your nature of business.</span>
+    </div>
+
+    <!-- 3. Tag Line -->
+    <div class="field">
+      <label for="tagline">
+        Tag line
+        <span class="hint">Your slogan — leave blank if you don't have one yet.</span>
+      </label>
+      <div class="line-wrap">
+        <input type="text" id="tagline" name="Tag Line"
+               placeholder="e.g. "Crafted with intention"" />
+      </div>
+    </div>
+
+    <!-- 4. Color Options -->
+    <div class="field">
+      <label for="colors">
+        Color options
+        <span class="hint">Preferred palette — or click swatches to quick-select.</span>
+      </label>
+      <div class="line-wrap">
+        <input type="text" id="colors" name="Color Options"
+               placeholder="e.g. Navy, Gold, Soft cream…"
+               aria-describedby="swatch-hint" />
+      </div>
+      <p class="swatch-label" id="swatch-hint">Quick select</p>
+      <div class="color-swatches" role="group" aria-labelledby="swatch-hint">
+        <button type="button" class="swatch" style="background:#1b3a52" aria-label="Navy"   aria-pressed="false" data-color="Navy"></button>
+        <button type="button" class="swatch" style="background:#c8a456" aria-label="Gold"   aria-pressed="false" data-color="Gold"></button>
+        <button type="button" class="swatch" style="background:#e8534a" aria-label="Red"    aria-pressed="false" data-color="Red"></button>
+        <button type="button" class="swatch" style="background:#4a90a4" aria-label="Teal"   aria-pressed="false" data-color="Teal"></button>
+        <button type="button" class="swatch" style="background:#6a9b6e" aria-label="Green"  aria-pressed="false" data-color="Green"></button>
+        <button type="button" class="swatch" style="background:#8b5a8b" aria-label="Purple" aria-pressed="false" data-color="Purple"></button>
+        <button type="button" class="swatch" style="background:#d4734a" aria-label="Orange" aria-pressed="false" data-color="Orange"></button>
+        <button type="button" class="swatch" style="background:#222222" aria-label="Black"  aria-pressed="false" data-color="Black"></button>
+        <button type="button" class="swatch" style="background:#f5f0e8; border-color:rgba(27,58,82,0.25)"
+                aria-label="Cream" aria-pressed="false" data-color="Cream"></button>
+      </div>
+    </div>
+
+    <!-- 5. Icons -->
+    <div class="field">
+      <label for="icons">
+        Icon/s
+        <span class="hint">Objects or symbols for your logo. e.g. Rose, House, Compass.</span>
+      </label>
+      <div class="line-wrap">
+        <input type="text" id="icons" name="Icons"
+               placeholder="e.g. Leaf, Mountain, Star…" />
+      </div>
+    </div>
+
+    <!-- 6. Competitors -->
+    <div class="field">
+      <label for="competitors">
+        Competitors
+        <span class="hint">Brands in your space — helps us make your logo distinctive.</span>
+      </label>
+      <div class="line-wrap">
+        <textarea id="competitors" name="Competitors" rows="2"
+                  placeholder="List brand names or website URLs…"></textarea>
+      </div>
+    </div>
+
+    <!-- 7. Design Personality Traits -->
+    <div class="field">
+      <label for="traits">
+        Design personality traits
+        <span class="hint">Adjectives that describe your brand. e.g. Youthful, Feminine, Bold, Luxury.</span>
+      </label>
+      <div class="line-wrap">
+        <input type="text" id="traits" name="Design Personality Traits"
+               placeholder="e.g. Elegant, Minimalist, Playful…" />
+      </div>
+    </div>
+
+    <!-- 8. Target Audience -->
+    <div class="field" id="field-audience">
+      <label for="audience">
+        Target audience<span class="req" aria-label="required"> *</span>
+        <span class="hint">Who is your ideal customer? Age, profession, lifestyle.</span>
+      </label>
+      <div class="line-wrap">
+        <textarea id="audience" name="Target Audience" rows="2"
+                  placeholder="e.g. Women 25–40, wellness enthusiasts…"
+                  required aria-required="true" aria-describedby="err-audience"></textarea>
+      </div>
+      <span class="field-error" id="err-audience" role="alert">Please describe your target audience.</span>
+    </div>
+
+    <!-- 9. Email -->
+    <div class="field" id="field-email">
+      <label for="reply-email">
+        Your email address<span class="req" aria-label="required"> *</span>
+        <span class="hint">We'll send you a copy and follow up here.</span>
+      </label>
+      <div class="line-wrap">
+        <input type="email" id="reply-email" name="_replyto"
+               placeholder="you@example.com"
+               required aria-required="true" aria-describedby="err-email"
+               autocomplete="email" />
+      </div>
+      <span class="field-error" id="err-email" role="alert">Please enter a valid email address.</span>
+    </div>
+
+    <!-- Divider -->
+    <div class="section-divider" aria-hidden="true"></div>
+
+    <!-- Inspirations -->
+    <div style="margin-bottom: 36px;">
+      <p class="inspo-heading">Please send us your inspirations / pegs for your logo design.</p>
+
+      <button
+        type="button"
+        class="upload-btn"
+        id="dropArea"
+        aria-label="Upload inspiration files"
+        aria-describedby="fileNames"
+        onclick="document.getElementById('inspoFile').click()"
+        onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();document.getElementById('inspoFile').click()}"
+      >
+        <svg class="upload-icon" width="26" height="26" viewBox="0 0 24 24"
+             fill="none" stroke="currentColor" stroke-width="1.5"
+             aria-hidden="true" focusable="false">
+          <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+          <polyline points="17 8 12 3 7 8"/>
+          <line x1="12" y1="3" x2="12" y2="15"/>
+        </svg>
+        <span class="upload-text">Click or press Enter to attach images or PDFs</span>
+        <span class="upload-ext">PNG, JPG, PDF — up to 5 files</span>
+        <input type="file" id="inspoFile" name="Inspiration Files"
+               multiple accept="image/*,.pdf"
+               onchange="showFiles(this)" tabindex="-1" />
+      </button>
+
+      <div class="file-names" id="fileNames"
+           aria-live="polite" aria-atomic="true"></div>
+
+      <label class="inspo-notes-label" for="inspoNotes">Or describe your inspirations in words</label>
+      <div class="line-wrap">
+        <textarea id="inspoNotes" name="Inspiration Notes"
+                  class="inspo-notes-input" rows="2"
+                  placeholder="Logos, styles, or brands you admire…"></textarea>
+      </div>
+    </div>
+
+  </form>
+
+  <!-- Submit (outside padding of form for full-width feel) -->
+  <div class="submit-area">
+    <button type="submit" form="briefForm" class="btn-submit">
+      <span>Send My Brief</span>
+    </button>
+  </div>
+
+  <!-- Footer -->
+  <footer class="card-footer">
+    <span class="footer-brand">Spiffy Owl Design Studio</span>
+    <div class="footer-contacts">
+      <div class="footer-item">
+        <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"
+             aria-hidden="true" focusable="false">
+          <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
+        </svg>
+        <span>Spiffy Owl</span>
+      </div>
+      <div class="footer-item">
+        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+             stroke-width="2" aria-hidden="true" focusable="false">
+          <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+          <circle cx="12" cy="12" r="4"/>
+          <circle cx="17.5" cy="6.5" r="0.8" fill="currentColor" stroke="none"/>
+        </svg>
+        <span>spiffyowl</span>
+      </div>
+      <div class="footer-item">
+        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+             stroke-width="2" aria-hidden="true" focusable="false">
+          <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+          <polyline points="22,6 12,13 2,6"/>
+        </svg>
+        <span>spiffyowl@yahoo.com</span>
+      </div>
+    </div>
+  </footer>
+
+</div><!-- .card -->
+
+<!-- Status toast -->
+<div class="toast" id="toast" role="status" aria-live="polite">Brief sent successfully!</div>
+
+<script>
+  // File display
+  function showFiles(input) {
+    const el = document.getElementById('fileNames');
+    const names = Array.from(input.files).map(f => f.name).join(', ');
+    el.textContent = names ? 'Selected: ' + names : '';
+  }
+
+  // Color swatches
+  document.querySelectorAll('.swatch').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const input   = document.getElementById('colors');
+      const color   = btn.dataset.color;
+      const pressed = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', String(!pressed));
+      const parts = input.value.split(',').map(s => s.trim()).filter(Boolean)
+                              .filter(s => s.toLowerCase() !== color.toLowerCase());
+      if (!pressed) parts.push(color);
+      input.value = parts.join(', ');
+    });
+  });
+
+  // Drag and drop on upload
+  const drop = document.getElementById('dropArea');
+  ['dragenter','dragover'].forEach(e => {
+    drop.addEventListener(e, ev => {
+      ev.preventDefault();
+      drop.style.borderColor = 'var(--gold)';
+      drop.style.background  = 'rgba(200,164,86,0.07)';
+    });
+  });
+  ['dragleave','drop'].forEach(e => {
+    drop.addEventListener(e, ev => {
+      ev.preventDefault();
+      drop.style.borderColor = '';
+      drop.style.background  = '';
+    });
+  });
+  drop.addEventListener('drop', ev => {
+    const fi = document.getElementById('inspoFile');
+    try { fi.files = ev.dataTransfer.files; } catch(_) {}
+    showFiles(fi);
+  });
+
+  // Auto-resize textareas
+  document.querySelectorAll('textarea').forEach(ta => {
+    ta.addEventListener('input', () => {
+      ta.style.height = 'auto';
+      ta.style.height = ta.scrollHeight + 'px';
+    });
+  });
+
+  // Validation
+  const form = document.getElementById('briefForm');
+
+  form.addEventListener('submit', e => {
+    let valid = true;
+    const rules = [
+      { wrap: 'field-company',  el: 'company',     check: v => v.trim().length > 0 },
+      { wrap: 'field-business', el: 'business',    check: v => v.trim().length > 0 },
+      { wrap: 'field-audience', el: 'audience',    check: v => v.trim().length > 0 },
+      { wrap: 'field-email',    el: 'reply-email', check: v => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v) },
+    ];
+
+    rules.forEach(({ wrap, el, check }) => {
+      const wrapEl = document.getElementById(wrap);
+      const input  = document.getElementById(el);
+      if (!wrapEl || !input) return;
+      if (!check(input.value)) {
+        wrapEl.classList.add('invalid');
+        valid = false;
+      } else {
+        wrapEl.classList.remove('invalid');
+      }
+    });
+
+    if (!valid) {
+      e.preventDefault();
+      const first = form.querySelector('.field.invalid input, .field.invalid textarea');
+      if (first) first.focus();
+    }
+  });
+
+  form.querySelectorAll('input, textarea').forEach(el => {
+    el.addEventListener('input', () => el.closest('.field')?.classList.remove('invalid'));
+  });
+
+  // Redirect & toast
+  document.getElementById('next-url').value = window.location.href + '?sent=1';
+  if (window.location.search.includes('sent=1')) {
+    const t = document.getElementById('toast');
+    t.style.display = 'block';
+    setTimeout(() => { t.style.display = 'none'; }, 5000);
+    history.replaceState(null, '', window.location.pathname);
+  }
+</script>
+</body>
+</html>
